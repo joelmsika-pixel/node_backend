@@ -81,7 +81,7 @@ app.use((req, _res, next) => {
 })
 app.get('/', (_req, res) => {
   res.json({
-    name: 'Biashara Manager Node Backend',
+    name: 'Bizikua Node Backend',
     status: 'ok',
     frontend_url: frontendUrls[0],
     api_base: '/api',
@@ -398,7 +398,7 @@ app.post('/api/forgot-password', rateLimit({ windowMs: 3_600_000, limit: 3, stan
         : undefined,
     })
     await transporter.sendMail({
-      from: smtpFrom, to: email, subject: 'Reset your Biashara Manager password',
+      from: smtpFrom, to: email, subject: 'Reset your Bizikua password',
       text: `Hello ${user.name},\n\nUse this link to reset your password. It expires in 60 minutes:\n${url}`,
     })
   }

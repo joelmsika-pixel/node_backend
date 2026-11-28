@@ -1,4 +1,4 @@
-# Biashara Manager Node Backend
+# Bizikua Node Backend
 
 TypeScript/Node.js API using Express and PostgreSQL. The API connects to the
 existing PostgreSQL database and records payments received outside the
